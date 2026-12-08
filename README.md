@@ -49,34 +49,13 @@ I enjoy building practical DevOps solutions, automating deployment workflows, an
 
 **Version Control**
 - Git, GitHub, Bitbucket
+  
+### 🤝 Connect With Me
 
----
+- 💼 LinkedIn: [Vidyashree K](https://www.linkedin.com/in/vidyashree-k-122906449/)
+- 💻 GitHub: [@vidyashreekrishnamurthy](https://github.com/vidyashreekrishnamurthy)
 
-### 🚀 Featured Projects
-
-**1. Automated CI/CD Pipeline with Kubernetes Deployment**
-
-- Automated application build and deployment using Jenkins.
-- Containerized applications using Docker.
-- Deployed applications on Kubernetes.
-- Integrated monitoring using Prometheus and Grafana.
-
-**2. Three-Tier Application Deployment on AWS EKS**
-
-- Worked with AWS infrastructure and Kubernetes.
-- Configured Jenkins for CI/CD automation.
-- Used Terraform for infrastructure provisioning.
-- Integrated AWS Load Balancer Controller.
-
-**3. DevOps CI/CD Project**
-
-- Built a Java-based application deployment workflow.
-- Integrated Docker, Jenkins, and Kubernetes.
-- Configured PostgreSQL database connectivity.
-- Implemented application monitoring and health checks.
-
----
-
+  
 ### 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vidyashreekrishnamurthy&show_icons=true&theme=tokyonight)
