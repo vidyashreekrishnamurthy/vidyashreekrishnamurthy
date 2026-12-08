@@ -55,20 +55,4 @@ I enjoy building practical DevOps solutions, automating deployment workflows, an
 - 💼 LinkedIn: [Vidyashree K](https://www.linkedin.com/in/vidyashree-k-122906449/)
 - 💻 GitHub: [@vidyashreekrishnamurthy](https://github.com/vidyashreekrishnamurthy)
 
-  
-### 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vidyashreekrishnamurthy&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vidyashreekrishnamurthy&layout=compact&theme=tokyonight)
-
----
-
-### 🤝 Connect With Me
-
-- 💼 LinkedIn: [Vidyashree K](https://www.linkedin.com/in/vidyashree-krishnamurthy-32269724b/)
-- 💻 GitHub: [@vidyashreekrishnamurthy](https://github.com/vidyashreekrishnamurthy)
-
----
-
 ⭐ Thanks for visiting my GitHub profile! Feel free to explore my repositories and projects.
